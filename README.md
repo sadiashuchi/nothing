@@ -1,3 +1,5 @@
+sln 2: 
+```c
 #include<stdio.h>
 int main()
 {
@@ -7,3 +9,4 @@ int main()
     printf("%d",M%K);
     return 0;
 }
+```
